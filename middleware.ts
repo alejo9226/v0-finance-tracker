@@ -1,5 +1,7 @@
 import { createI18nMiddleware } from 'next-international/middleware'
-import { NextRequest } from 'next/server'
+import { NextRequest, NextResponse } from 'next/server'
+
+import { SHORT_LINKS } from '@/lib/constants/shortLinks'
 
 const SUPPORTED_LOCALES = ['en', 'es', 'pt']
 
@@ -21,6 +23,14 @@ const I18nMiddleware = createI18nMiddleware({
 })
  
 export function middleware(request: NextRequest) {
+  const shortLinkMatch = request.nextUrl.pathname.match(/^\/go\/([^/]+)\/?$/)
+  if (shortLinkMatch) {
+    const destination = SHORT_LINKS[shortLinkMatch[1]]
+    if (destination) {
+      return NextResponse.redirect(destination, 307)
+    }
+  }
+
   return I18nMiddleware(request)
 }
  
