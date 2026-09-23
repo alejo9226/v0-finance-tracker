@@ -8,4 +8,6 @@ export const SHORT_LINKS: Record<string, string> = {
     'https://spendro.io/es?utm_source=linkedin&utm_medium=personal_outreach&utm_campaign=discovery_loi&utm_content=linkedin-1stdeg-w1',
   '2nd-w1':
     'https://spendro.io/es?utm_source=linkedin&utm_medium=personal_outreach&utm_campaign=discovery_loi&utm_content=linkedin-2nddeg-w1',
+  '2nd-w2':
+    'https://spendro.io/es?utm_source=linkedin&utm_medium=personal_outreach&utm_campaign=discovery_loi&utm_content=linkedin-2nddeg-w2',
 }
