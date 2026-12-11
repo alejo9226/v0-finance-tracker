@@ -23,5 +23,6 @@ export function pickLegalDocument(locale: string, docs: { en: LegalDocument; es:
 // before merging, because both pages tell users to write here.
 export const LEGAL_CONTACT_EMAIL = 'privacy@spendro.io'
 
-// CHECK: operator name as it should appear publicly.
-export const LEGAL_OPERATOR_NAME = 'Alejandro Alfaro Mariño'
+// Name and first surname only (Alejandro's choice, 2026-12-11). Swap for the
+// company name if Spendro moves to a company (e.g. an SAS).
+export const LEGAL_OPERATOR_NAME = 'Alejandro Alfaro'
