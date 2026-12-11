@@ -15,7 +15,7 @@ const privacyEs: LegalDocument = {
       bullets: [
         'Datos de cuenta: tu correo, tu nombre y, si usas Iniciar sesión con Apple, el identificador que Apple nos entrega (que puede ser un correo privado de reenvío).',
         'Datos financieros que ingresas o importas: cuentas, activos, pasivos, saldos, transacciones, categorías, presupuestos y recordatorios, incluidos los archivos CSV que importes.',
-        'Texto que nos envías para crear transacciones: SMS del banco o notificaciones de Apple Wallet compartidos con Atajos, texto dictado (la voz se transcribe en tu dispositivo, solo recibimos el texto) y facturas que reenvías a tu correo de Spendro, incluidos sus PDF.',
+        'Texto que nos envías para crear transacciones: SMS del banco o notificaciones de Apple Wallet compartidos con Atajos y texto dictado (la voz se transcribe en tu dispositivo, solo recibimos el texto).',
         'Los mensajes que escribes en el chat con IA.',
         'Datos del dispositivo: un token de notificaciones para enviarte los recordatorios que configures.',
         'Datos del sitio web: el correo que nos das para la lista de espera y datos de uso que recogen las herramientas de analítica listadas abajo.',
@@ -25,7 +25,7 @@ const privacyEs: LegalDocument = {
       heading: 'Para qué los usamos',
       bullets: [
         'Para que la app funcione: guardar tus finanzas, calcular saldos y mostrar tu patrimonio.',
-        'Para convertir SMS, notificaciones, texto dictado y facturas en transacciones, y responder tus preguntas en el chat con IA.',
+        'Para convertir SMS, notificaciones y texto dictado en transacciones, y responder tus preguntas en el chat con IA.',
         'Para enviarte los recordatorios y notificaciones que actives.',
         'Para mantener el servicio seguro, corregir errores y entender cómo se usa el sitio web.',
         'Para contactarte sobre tu cuenta o la lista de espera.',
@@ -34,8 +34,8 @@ const privacyEs: LegalDocument = {
     {
       heading: 'Procesamiento con IA',
       paragraphs: [
-        'Para leer SMS, notificaciones, texto dictado, facturas y archivos importados, y para el chat con IA, enviamos el texto necesario (y, en el chat, los datos financieros necesarios para responder) a OpenAI y Anthropic. Ellos lo procesan solo para devolvernos un resultado.',
-        'No enviamos tu nombre, correo, ID de usuario ni ningún otro identificador de tu cuenta en estas solicitudes, así que los proveedores no pueden saber a qué usuario de Spendro pertenecen los datos. Sin embargo, no eliminamos los datos que ya vienen dentro del texto: por ejemplo, una factura puede mostrar tu nombre o número de documento, y el chat con IA recibe lo que escribas.',
+        'Para leer SMS, notificaciones, texto dictado y archivos importados, y para el chat con IA, enviamos el texto necesario (y, en el chat, los datos financieros necesarios para responder) a OpenAI y Anthropic. Ellos lo procesan solo para devolvernos un resultado.',
+        'No enviamos tu nombre, correo, ID de usuario ni ningún otro identificador de tu cuenta en estas solicitudes, así que los proveedores no pueden saber a qué usuario de Spendro pertenecen los datos. Sin embargo, no eliminamos los datos que ya vienen dentro del texto: por ejemplo, un SMS del banco puede incluir el nombre de la persona a quien le pagaste, y el chat con IA recibe lo que escribas.',
         'Según sus términos de API, OpenAI y Anthropic no usan los datos enviados por API para entrenar sus modelos y los guardan solo por un tiempo limitado para detectar abusos. La IA puede equivocarse, así que revisa las transacciones que la app crea por ti.',
       ],
     },
@@ -44,7 +44,6 @@ const privacyEs: LegalDocument = {
       bullets: [
         'Supabase: base de datos, autenticación y funciones del servidor, alojados en Estados Unidos (AWS us-east-1).',
         'OpenAI y Anthropic: procesamiento con IA, como se describe arriba.',
-        'Mailgun: recibe las facturas que reenvías a Spendro.',
         'Apple: Iniciar sesión con Apple y notificaciones push.',
         'Vercel: aloja el sitio web, con Vercel Analytics.',
         'Solo en el sitio web: Google Tag Manager y Google Analytics, Meta Pixel y Microsoft Clarity, para medir visitas y campañas.',

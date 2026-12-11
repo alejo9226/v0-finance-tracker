@@ -3,6 +3,8 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 // Reviewed against the app and the Supabase edge functions on 2026-12-10 (FI-203).
 // If a data flow changes (new AI provider, new analytics, new storage), update
 // this file and privacy.es.ts in the same PR.
+// Invoice email forwarding (Mailgun + AI on invoice PDFs) is left out on
+// purpose: only the founder uses it. Add it here before it ships to users.
 const privacyEn: LegalDocument = {
   title: 'Privacy Policy',
   lastUpdatedLabel: 'Last updated',
@@ -17,7 +19,7 @@ const privacyEn: LegalDocument = {
       bullets: [
         'Account data: your email address, your name and, if you use Sign in with Apple, the identifier Apple gives us (which may be a private relay email).',
         'Financial data you enter or import: accounts, assets, liabilities, balances, transactions, categories, budgets and reminders, including CSV files you import.',
-        'Text you send us to create transactions: bank SMS or Apple Wallet notifications shared through Shortcuts, dictated text (speech is transcribed on your device, we receive only the text) and invoice emails you forward to your Spendro address, including PDF attachments.',
+        'Text you send us to create transactions: bank SMS or Apple Wallet notifications shared through Shortcuts, and dictated text (speech is transcribed on your device, we receive only the text).',
         'Messages you write in the AI chat.',
         'Device data: a push notification token so we can send the reminders you set.',
         'Website data: the email you give us to join the waitlist, and usage data collected by the analytics tools listed below.',
@@ -27,7 +29,7 @@ const privacyEn: LegalDocument = {
       heading: 'How we use it',
       bullets: [
         'To run the app: store your finances, calculate balances and show your net worth.',
-        'To turn SMS, notifications, dictated text and invoices into transactions, and to answer your questions in the AI chat.',
+        'To turn SMS, notifications and dictated text into transactions, and to answer your questions in the AI chat.',
         'To send the reminders and notifications you turn on.',
         'To keep the service secure, fix bugs and understand how the website is used.',
         'To contact you about your account or the waitlist.',
@@ -36,8 +38,8 @@ const privacyEn: LegalDocument = {
     {
       heading: 'AI processing',
       paragraphs: [
-        'To read SMS, notifications, dictated text, invoices and imported files, and to power the AI chat, we send the relevant text (and, for the chat, the financial data needed to answer) to OpenAI and Anthropic. They process it only to return a result to us.',
-        'We do not send your name, email, user ID or any other account identifier with these requests, so the providers cannot tell which Spendro user the data belongs to. We do not remove details that are already inside the text, though: for example, an invoice may show your name or ID number, and the AI chat receives whatever you write.',
+        'To read SMS, notifications, dictated text and imported files, and to power the AI chat, we send the relevant text (and, for the chat, the financial data needed to answer) to OpenAI and Anthropic. They process it only to return a result to us.',
+        'We do not send your name, email, user ID or any other account identifier with these requests, so the providers cannot tell which Spendro user the data belongs to. We do not remove details that are already inside the text, though: for example, a bank SMS may include the name of the person you paid, and the AI chat receives whatever you write.',
         'Under their API terms, OpenAI and Anthropic do not use data sent through their APIs to train their models, and keep it only for a limited time for abuse monitoring. AI results can be wrong, so please review transactions the app creates for you.',
       ],
     },
@@ -46,7 +48,6 @@ const privacyEn: LegalDocument = {
       bullets: [
         'Supabase: database, authentication and server functions, hosted in the United States (AWS us-east-1).',
         'OpenAI and Anthropic: AI processing, as described above.',
-        'Mailgun: receives the invoice emails you forward to Spendro.',
         'Apple: Sign in with Apple and push notifications.',
         'Vercel: hosts the website, with Vercel Analytics.',
         'On the website only: Google Tag Manager and Google Analytics, Meta Pixel and Microsoft Clarity, to measure visits and campaigns.',
