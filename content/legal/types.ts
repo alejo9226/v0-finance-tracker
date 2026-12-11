@@ -19,9 +19,10 @@ export function pickLegalDocument(locale: string, docs: { en: LegalDocument; es:
   return locale === 'es' ? docs.es : docs.en
 }
 
-// CHECK: there is no support mailbox yet. Create this address (or change it)
-// before merging, because both pages tell users to write here.
-export const LEGAL_CONTACT_EMAIL = 'privacy@spendro.io'
+// Forwarded to Alejandro's inbox by a Mailgun Route on the inbound.spendro.io
+// domain (the account allows one domain). Move to privacy@spendro.io if the
+// root domain ever gets mail.
+export const LEGAL_CONTACT_EMAIL = 'privacy@inbound.spendro.io'
 
 // Name and first surname only (Alejandro's choice, 2026-12-11). Swap for the
 // company name if Spendro moves to a company (e.g. an SAS).
