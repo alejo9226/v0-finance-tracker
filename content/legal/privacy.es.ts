@@ -35,6 +35,7 @@ const privacyEs: LegalDocument = {
       heading: 'Procesamiento con IA',
       paragraphs: [
         'Para leer SMS, notificaciones, texto dictado, facturas y archivos importados, y para el chat con IA, enviamos el texto necesario (y, en el chat, los datos financieros necesarios para responder) a OpenAI y Anthropic. Ellos lo procesan solo para devolvernos un resultado.',
+        'No enviamos tu nombre, correo, ID de usuario ni ningún otro identificador de tu cuenta en estas solicitudes, así que los proveedores no pueden saber a qué usuario de Spendro pertenecen los datos. Sin embargo, no eliminamos los datos que ya vienen dentro del texto: por ejemplo, una factura puede mostrar tu nombre o número de documento, y el chat con IA recibe lo que escribas.',
         'Según sus términos de API, OpenAI y Anthropic no usan los datos enviados por API para entrenar sus modelos y los guardan solo por un tiempo limitado para detectar abusos. La IA puede equivocarse, así que revisa las transacciones que la app crea por ti.',
       ],
     },
