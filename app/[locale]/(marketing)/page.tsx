@@ -490,6 +490,14 @@ export default async function Home({
             {t('marketing.landing.footer.become-tester')}
           </Link>
         </Button> */}
+        <nav className="mb-3 flex justify-center gap-4 text-xs text-landing-text-muted">
+          <Link href="/privacy" className="hover:text-landing-text">
+            {t('marketing.footer.privacy')}
+          </Link>
+          <Link href="/terms" className="hover:text-landing-text">
+            {t('marketing.footer.terms')}
+          </Link>
+        </nav>
         <p className="text-xs text-landing-text-muted">{t('marketing.landing.footer.copyright')}</p>
         <p className="mt-1 text-xs text-landing-text-muted/80">
           {t('marketing.landing.footer.developed-by')}{' '}
