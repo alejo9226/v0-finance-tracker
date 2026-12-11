@@ -4,7 +4,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const termsEs: LegalDocument = {
   title: 'Términos de uso',
   lastUpdatedLabel: 'Última actualización',
-  lastUpdated: '10 de diciembre de 2026', // CHECK: poner la fecha de publicación
+  lastUpdated: '11 de diciembre de 2026',
   intro: [
     `Estos términos regulan el uso de Spendro, la app para iPhone y el sitio web que opera ${LEGAL_OPERATOR_NAME}, persona natural con domicilio en Colombia ("nosotros"). Al crear una cuenta o usar Spendro los aceptas. Si no estás de acuerdo, por favor no la uses.`,
   ],
@@ -47,7 +47,7 @@ const termsEs: LegalDocument = {
     {
       heading: 'Planes pagos',
       paragraphs: [
-        // CHECK: confirmar cómo se venden los planes (compra en la App Store o en la web) antes del lanzamiento.
+        // NOTA: genérico a propósito; revisar cuando se decida el canal de venta del plan pago.
         'Algunas funciones pueden requerir un plan pago. Los precios y lo que incluye cada plan se muestran antes de comprar. Las compras hechas en la App Store las cobra Apple, y se cancelan o reembolsan con Apple, según sus términos.',
       ],
     },

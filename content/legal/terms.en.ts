@@ -4,7 +4,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const termsEn: LegalDocument = {
   title: 'Terms of Use',
   lastUpdatedLabel: 'Last updated',
-  lastUpdated: 'December 10, 2026', // CHECK: set to the publish date
+  lastUpdated: 'December 11, 2026',
   intro: [
     `These terms govern your use of Spendro, the iPhone app and website run by ${LEGAL_OPERATOR_NAME}, an individual based in Colombia ("we", "us"). By creating an account or using Spendro you agree to them. If you don't agree, please don't use it.`,
   ],
@@ -47,7 +47,7 @@ const termsEn: LegalDocument = {
     {
       heading: 'Paid plans',
       paragraphs: [
-        // CHECK: confirm how paid plans are sold (App Store in-app purchase vs. web) before launch.
+        // NOTE: generic on purpose; revisit once the paid plan's sales channel is decided.
         'Some features may require a paid plan. Prices and what each plan includes are shown before you buy. Purchases made through the App Store are billed and can be cancelled or refunded by Apple, under Apple’s terms.',
       ],
     },

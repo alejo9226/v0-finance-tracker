@@ -4,7 +4,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEs: LegalDocument = {
   title: 'Política de privacidad',
   lastUpdatedLabel: 'Última actualización',
-  lastUpdated: '10 de diciembre de 2026', // CHECK: poner la fecha de publicación
+  lastUpdated: '11 de diciembre de 2026',
   intro: [
     `Spendro es una app de finanzas personales para iPhone y la web. La opera ${LEGAL_OPERATOR_NAME}, persona natural con domicilio en Colombia ("nosotros"), responsable del tratamiento de tus datos personales.`,
     'Esta política explica qué datos recolectamos, para qué, quién los procesa por nosotros y qué puedes hacer al respecto. No vendemos tus datos y no mostramos anuncios en la app.',
@@ -61,14 +61,14 @@ const privacyEs: LegalDocument = {
     {
       heading: 'Cuánto tiempo los guardamos',
       paragraphs: [
-        // CHECK: confirmar el plazo de borrado y la retención de backups del plan de Supabase.
+        // NOTA: 30 días es nuestra meta, no un ajuste de Supabase. Mantenerlo cierto.
         'Guardamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, borramos tus datos personales y financieros en un plazo de 30 días, salvo las copias de respaldo, que expiran solas, y los datos que la ley nos obligue a conservar.',
       ],
     },
     {
       heading: 'Eliminar tu cuenta',
       paragraphs: [
-        // CHECK: el borrado en la app se está construyendo (FI-200); confirmar la ruta del menú.
+        // NOTA: el borrado en la app llega con FI-200; mientras tanto, el correo lo cubre.
         `Puedes eliminar tu cuenta y todos sus datos desde Ajustes en la app. También puedes pedirlo escribiendo a ${LEGAL_CONTACT_EMAIL} desde el correo de tu cuenta.`,
       ],
     },

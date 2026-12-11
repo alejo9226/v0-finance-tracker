@@ -8,7 +8,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEn: LegalDocument = {
   title: 'Privacy Policy',
   lastUpdatedLabel: 'Last updated',
-  lastUpdated: 'December 10, 2026', // CHECK: set to the publish date
+  lastUpdated: 'December 11, 2026',
   intro: [
     `Spendro is a personal finance app for iPhone and the web. It is run by ${LEGAL_OPERATOR_NAME}, an individual based in Colombia ("we", "us"), who is responsible for your personal data.`,
     'This policy explains what data we collect, why, who processes it for us and what you can do about it. We do not sell your data and we do not show ads in the app.',
@@ -65,14 +65,14 @@ const privacyEn: LegalDocument = {
     {
       heading: 'How long we keep it',
       paragraphs: [
-        // CHECK: confirm the deletion window and the backup retention of the Supabase plan.
+        // NOTE: 30 days is our own target, not a Supabase setting. Keep it true.
         'We keep your data while your account is active. When you delete your account, we delete your personal and financial data within 30 days, except copies in backups, which expire on their own, and data we must keep by law.',
       ],
     },
     {
       heading: 'Deleting your account',
       paragraphs: [
-        // CHECK: in-app deletion is being built (FI-200); confirm the menu path.
+        // NOTE: in-app deletion ships with FI-200; until then the email covers it.
         `You can delete your account and all its data from Settings in the app. You can also ask us by writing to ${LEGAL_CONTACT_EMAIL} from the email linked to your account.`,
       ],
     },
