@@ -8,7 +8,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEn: LegalDocument = {
   title: 'Privacy Policy',
   lastUpdatedLabel: 'Last updated',
-  lastUpdated: 'December 11, 2026',
+  lastUpdated: 'December 22, 2026',
   intro: [
     `Spendro is a personal finance app for iPhone and the web. It is run by ${LEGAL_OPERATOR_NAME}, an individual based in Colombia ("we", "us"), who is responsible for your personal data.`,
     'This policy explains what data we collect, why, who processes it for us and what you can do about it. We do not sell your data and we do not show ads in the app.',
@@ -49,6 +49,7 @@ const privacyEn: LegalDocument = {
         'Supabase: database, authentication and server functions, hosted in the United States (AWS us-east-1).',
         'OpenAI and Anthropic: AI processing, as described above.',
         'Apple: Sign in with Apple and push notifications.',
+        'Resend: sends our account emails (such as sign-up confirmation and password reset), so it receives your email address and the content of those emails.',
         'Vercel: hosts the website, with Vercel Analytics.',
         'On the website only: Google Tag Manager and Google Analytics, Meta Pixel and Microsoft Clarity, to measure visits and campaigns.',
       ],

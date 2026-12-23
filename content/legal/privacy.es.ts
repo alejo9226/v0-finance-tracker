@@ -4,7 +4,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEs: LegalDocument = {
   title: 'Política de privacidad',
   lastUpdatedLabel: 'Última actualización',
-  lastUpdated: '11 de diciembre de 2026',
+  lastUpdated: '22 de diciembre de 2026',
   intro: [
     `Spendro es una app de finanzas personales para iPhone y la web. La opera ${LEGAL_OPERATOR_NAME}, persona natural con domicilio en Colombia ("nosotros"), responsable del tratamiento de tus datos personales.`,
     'Esta política explica qué datos recolectamos, para qué, quién los procesa por nosotros y qué puedes hacer al respecto. No vendemos tus datos y no mostramos anuncios en la app.',
@@ -45,6 +45,7 @@ const privacyEs: LegalDocument = {
         'Supabase: base de datos, autenticación y funciones del servidor, alojados en Estados Unidos (AWS us-east-1).',
         'OpenAI y Anthropic: procesamiento con IA, como se describe arriba.',
         'Apple: Iniciar sesión con Apple y notificaciones push.',
+        'Resend: envía los correos de tu cuenta (como la confirmación de registro y el cambio de contraseña), así que recibe tu correo electrónico y el contenido de esos mensajes.',
         'Vercel: aloja el sitio web, con Vercel Analytics.',
         'Solo en el sitio web: Google Tag Manager y Google Analytics, Meta Pixel y Microsoft Clarity, para medir visitas y campañas.',
       ],
