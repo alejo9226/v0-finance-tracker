@@ -153,6 +153,7 @@ export default {
       'copyright': '© 2026 Spendro. Todos os direitos reservados.',
       'terms': 'Termos',
       'privacy': 'Privacidade',
+      'support': 'Suporte',
       'contact': 'Contato',
     },
   },
