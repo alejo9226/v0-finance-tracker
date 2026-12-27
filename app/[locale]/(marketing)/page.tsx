@@ -79,7 +79,7 @@ export default async function Home({
                 alt="Spendro"
                 width={36}
                 height={36}
-                className="h-12 w-12 rounded-full object-cover"
+                className="h-12 w-12 object-cover"
               />
               <span className="text-sm font-semibold tracking-wide sm:text-base">Spendro</span>
             </div>
