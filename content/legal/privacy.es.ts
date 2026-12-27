@@ -4,7 +4,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEs: LegalDocument = {
   title: 'Política de privacidad',
   lastUpdatedLabel: 'Última actualización',
-  lastUpdated: '22 de diciembre de 2026',
+  lastUpdated: '27 de diciembre de 2026',
   intro: [
     `Spendro es una app de finanzas personales para iPhone y la web. La opera ${LEGAL_OPERATOR_NAME}, persona natural con domicilio en Colombia ("nosotros"), responsable del tratamiento de tus datos personales.`,
     'Esta política explica qué datos recolectamos, para qué, quién los procesa por nosotros y qué puedes hacer al respecto. No vendemos tus datos y no mostramos anuncios en la app.',
@@ -17,6 +17,7 @@ const privacyEs: LegalDocument = {
         'Datos financieros que ingresas o importas: cuentas, activos, pasivos, saldos, transacciones, categorías, presupuestos y recordatorios, incluidos los archivos CSV que importes.',
         'Texto que nos envías para crear transacciones: SMS del banco o notificaciones de Apple Wallet compartidos con Atajos y texto dictado (la voz se transcribe en tu dispositivo, solo recibimos el texto).',
         'Los mensajes que escribes en el chat con IA.',
+        'Registros de uso de la IA: cada vez que usas una función de IA, guardamos qué función y qué modelo de IA fue, cuánto texto se procesó, su costo estimado para nosotros y la fecha. Estos registros están vinculados a tu cuenta y no incluyen el texto.',
         'Datos del dispositivo: un token de notificaciones para enviarte los recordatorios que configures.',
         'Datos del sitio web: el correo que nos das para la lista de espera y datos de uso que recogen las herramientas de analítica listadas abajo.',
       ],
@@ -27,6 +28,7 @@ const privacyEs: LegalDocument = {
         'Para que la app funcione: guardar tus finanzas, calcular saldos y mostrar tu patrimonio.',
         'Para convertir SMS, notificaciones y texto dictado en transacciones, y responder tus preguntas en el chat con IA.',
         'Para enviarte los recordatorios y notificaciones que actives.',
+        'Para saber cuánto se usan las funciones de IA y cuánto nos cuestan.',
         'Para mantener el servicio seguro, corregir errores y entender cómo se usa el sitio web.',
         'Para contactarte sobre tu cuenta o la lista de espera.',
       ],

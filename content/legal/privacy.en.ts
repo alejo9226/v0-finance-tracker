@@ -8,7 +8,7 @@ import { LEGAL_CONTACT_EMAIL, LEGAL_OPERATOR_NAME, type LegalDocument } from './
 const privacyEn: LegalDocument = {
   title: 'Privacy Policy',
   lastUpdatedLabel: 'Last updated',
-  lastUpdated: 'December 22, 2026',
+  lastUpdated: 'December 27, 2026',
   intro: [
     `Spendro is a personal finance app for iPhone and the web. It is run by ${LEGAL_OPERATOR_NAME}, an individual based in Colombia ("we", "us"), who is responsible for your personal data.`,
     'This policy explains what data we collect, why, who processes it for us and what you can do about it. We do not sell your data and we do not show ads in the app.',
@@ -21,6 +21,7 @@ const privacyEn: LegalDocument = {
         'Financial data you enter or import: accounts, assets, liabilities, balances, transactions, categories, budgets and reminders, including CSV files you import.',
         'Text you send us to create transactions: bank SMS or Apple Wallet notifications shared through Shortcuts, and dictated text (speech is transcribed on your device, we receive only the text).',
         'Messages you write in the AI chat.',
+        'AI usage records: each time you use an AI feature, we save which feature and AI model it was, how much text was processed, its estimated cost to us and the date. These records are linked to your account and do not include the text itself.',
         'Device data: a push notification token so we can send the reminders you set.',
         'Website data: the email you give us to join the waitlist, and usage data collected by the analytics tools listed below.',
       ],
@@ -31,6 +32,7 @@ const privacyEn: LegalDocument = {
         'To run the app: store your finances, calculate balances and show your net worth.',
         'To turn SMS, notifications and dictated text into transactions, and to answer your questions in the AI chat.',
         'To send the reminders and notifications you turn on.',
+        'To know how much the AI features are used and what they cost us.',
         'To keep the service secure, fix bugs and understand how the website is used.',
         'To contact you about your account or the waitlist.',
       ],
