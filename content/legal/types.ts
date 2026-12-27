@@ -1,4 +1,4 @@
-// Shape of a legal page (privacy policy, terms). Text lives in one file per
+// Shape of a plain text page (privacy policy, terms, support). Text lives in one file per
 // language next to this one; LegalPage renders it.
 export type LegalSection = {
   heading: string
@@ -8,8 +8,9 @@ export type LegalSection = {
 
 export type LegalDocument = {
   title: string
-  lastUpdatedLabel: string
-  lastUpdated: string
+  // Left out on the support page, which has no legal date.
+  lastUpdatedLabel?: string
+  lastUpdated?: string
   intro: string[]
   sections: LegalSection[]
 }

@@ -304,6 +304,7 @@ export default {
       'copyright': '© 2026 Spendro. Todos los derechos reservados.',
       'terms': 'Términos',
       'privacy': 'Privacidad',
+      'support': 'Soporte',
       'contact': 'Contacto',
     },
   },

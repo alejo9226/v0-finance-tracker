@@ -497,6 +497,9 @@ export default async function Home({
           <Link href="/terms" className="hover:text-landing-text">
             {t('marketing.footer.terms')}
           </Link>
+          <Link href="/support" className="hover:text-landing-text">
+            {t('marketing.footer.support')}
+          </Link>
         </nav>
         <p className="text-xs text-landing-text-muted">{t('marketing.landing.footer.copyright')}</p>
         <p className="mt-1 text-xs text-landing-text-muted/80">
